@@ -1,8 +1,9 @@
 # Title of Document
 
 # Table of Contents
-1. [Topic title] (#Topic-title)
-2. [Topic title 2] (#Topic-title-2)
+1. [Subtitle](#subtitle)
+2. [Table Example](#table-example)
+3. [Email Syntax Example](#email-syntax-example)
 
 ## Subtitle
 Here is my documentation.
